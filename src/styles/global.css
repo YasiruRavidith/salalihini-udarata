@@ -40,6 +40,13 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
   background: var(--night);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 body {
@@ -53,6 +60,8 @@ body {
   text-wrap: pretty;
   overflow-x: hidden;
   -webkit-tap-highlight-color: transparent;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
 
 h1,
